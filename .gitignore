@@ -1,0 +1,19 @@
+# --- REACT / FRONTEND ---
+node_modules/
+dist/
+build/
+.DS_Store
+*.local
+
+# --- PYTHON / BACKEND ---
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+
+# --- DATA (The 1.77GB fix) ---
+# Ignore the actual heavy PDFs
+data/Input_Documents/**/*.pdf
+# But keep the metadata and folders
+!data/Input_Documents/**/metadata.json

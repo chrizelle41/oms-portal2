@@ -1,0 +1,8 @@
+python-dotenv
+pypdf
+python-docx
+openpyxl
+pandas
+tqdm
+openai
+magnum
